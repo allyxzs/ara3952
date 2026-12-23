@@ -1,0 +1,33 @@
+{
+ "n": 3952,
+ "name": "Cancel-or-Keep Coach",
+ "function": "hands-on coach for subscriptions & recurring bills with weekly challenges and progress tracking",
+ "palette": "#fda4af",
+ "layout": "rail",
+ "port": 39520,
+ "defaults": [
+  50,
+  12.0,
+  6.0,
+  75.0
+ ],
+ "result": [
+  600.0,
+  225.0,
+  50.0,
+  375.0
+ ],
+ "inputs": [
+  "Weekly challenge amount",
+  "Weeks in the challenge",
+  "Weeks completed so far",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Challenge target total",
+  "Set aside so far",
+  "Adherence so far (%)",
+  "Still to go"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 96 H44 V72 H70 V48 H106\" fill=\"none\" stroke=\"#fda4af\" stroke-width=\"9\"/></svg>"
+}
